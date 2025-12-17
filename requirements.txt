@@ -1,0 +1,19 @@
+# Sudoku Generator and Solver - Requirements
+# Optional visualization and analysis dependencies
+
+# Core dependencies (included in Python standard library)
+# - random (for puzzle generation)
+# - time (for timing operations)
+# - functools (for decorators)
+# - csv (for data storage)
+# - os, sys (for file operations)
+# - copy (for deep copying grids)
+# - typing (for type hints)
+
+# Optional dependencies for enhanced features
+matplotlib>=3.5.0          # For puzzle visualizations and heatmaps
+numpy>=1.20.0              # For numerical computations (optional)
+
+# Development and testing
+pytest>=6.0.0             # For unit testing (optional)
+coverage>=5.0             # For code coverage (optional)
